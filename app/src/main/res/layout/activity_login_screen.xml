@@ -116,19 +116,20 @@
 
         <!-- Forgot Password -->
         <TextView
+            android:id="@+id/button_forgot"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Forgot Password?"
-            android:textSize="14sp"
-            android:textColor="#7F8C8D"
             android:layout_marginBottom="40dp"
-            android:padding="8dp" />
+            android:padding="8dp"
+            android:text="Forgot Password?"
+            android:textColor="#7F8C8D"
+            android:textSize="14sp" />
 
         <!-- Login Button -->
 
         <!-- Sign Up Text -->
         <Button
-            android:id="@+id/button"
+            android:id="@+id/button_login"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/secondary_color"

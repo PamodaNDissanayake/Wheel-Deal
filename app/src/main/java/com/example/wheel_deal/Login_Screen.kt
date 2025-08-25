@@ -19,5 +19,19 @@ class Login_Screen : AppCompatActivity() {
             startActivity(intent)
             finish()
         }
+
+        var gforgot = findViewById<android.widget.TextView>(R.id.button_forgot)
+        gforgot.setOnClickListener {
+            val intent = Intent(this, Forgot_Password::class.java)
+            startActivity(intent)
+            finish()
+        }
+
+        var goMenu = findViewById<android.widget.Button>(R.id.button_login)
+        goMenu.setOnClickListener {
+            val intent = Intent(this, Menu::class.java)
+            startActivity(intent)
+            finish()
+        }
     }
 }

@@ -1,3 +1,99 @@
 <resources>
     <string name="app_name">Wheel_Deal</string>
+    <string name="back">Back</string>
+
+    <!-- Search Form Labels -->
+    <string name="vehicle_type">Vehicle Type</string>
+    <string name="manufacturer">Manufacturer</string>
+    <string name="model">Model</string>
+    <string name="min_year">Min Year</string>
+    <string name="max_year">Max Year</string>
+    <string name="min_price">Min Price</string>
+    <string name="max_price">Max Price</string>
+    <string name="city">City</string>
+    <string name="condition">Condition</string>
+    <string name="fuel_type">Fuel Type</string>
+    <string name="transmission">Transmission</string>
+    <string name="search">Search</string>
+    <string name="enter_year">Enter Year</string>
+
+    <!-- Search Form Strings -->
+    <string name="vehicle_type_prompt">Any Type</string>
+    <string name="manufacturer_prompt">Any Make</string>
+    <string name="city_prompt">Any City</string>
+    <string name="condition_prompt">Any Condition</string>
+    <string name="fuel_type_prompt">Any Fuel</string>
+    <string name="transmission_prompt">Any Gear</string>
+    <string name="help_support"><![CDATA[Help & Support]]></string>
+
+    <!-- Search Form Arrays -->
+    <string-array name="vehicle_types">
+        <item>Any Type</item>
+        <item>Car</item>
+        <item>SUV</item>
+        <item>Truck</item>
+        <item>Van</item>
+        <item>Motorcycle</item>
+        <item>Bus</item>
+    </string-array>
+
+    <string-array name="manufacturers">
+        <item>Any Make</item>
+        <item>Toyota</item>
+        <item>Honda</item>
+        <item>Nissan</item>
+        <item>Suzuki</item>
+        <item>Mitsubishi</item>
+        <item>BMW</item>
+        <item>Mercedes</item>
+        <item>Audi</item>
+        <item>Hyundai</item>
+        <item>Mazda</item>
+        <item>Ford</item>
+        <item>Volkswagen</item>
+    </string-array>
+
+    <string-array name="cities">
+        <item>Any City</item>
+        <item>Colombo</item>
+        <item>Kandy</item>
+        <item>Galle</item>
+        <item>Negombo</item>
+        <item>Jaffna</item>
+        <item>Batticaloa</item>
+        <item>Ratnapura</item>
+        <item>Kurunegala</item>
+        <item>Anuradhapura</item>
+        <item>Matara</item>
+        <item>Badulla</item>
+        <item>Kalutara</item>
+        <item>Gampaha</item>
+        <item>Kegalle</item>
+    </string-array>
+
+    <string-array name="conditions">
+        <item>Any Condition</item>
+        <item>Brand New</item>
+        <item>Unregistered</item>
+        <item>Used</item>
+        <item>Reconditioned</item>
+    </string-array>
+
+    <string-array name="fuel_types">
+        <item>Any Fuel</item>
+        <item>Petrol</item>
+        <item>Diesel</item>
+        <item>Hybrid</item>
+        <item>Electric</item>
+        <item>CNG</item>
+        <item>LPG</item>
+    </string-array>
+
+    <string-array name="transmissions">
+        <item>Any Gear</item>
+        <item>Manual</item>
+        <item>Automatic</item>
+        <item>Semi-Automatic</item>
+        <item>CVT</item>
+    </string-array>
 </resources>
