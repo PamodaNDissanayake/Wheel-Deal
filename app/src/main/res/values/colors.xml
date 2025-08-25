@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PRIMARY COLORS (60% - Dominant) -->
+    <color name="primary_color">#FFFFFF</color>          <!-- Light neutral background -->
+
+
+    <!-- SECONDARY COLORS (30% - Supporting) -->
+    <color name="secondary_color">#1C274C</color>        <!-- Your existing green -->
+
+
+    <!-- ACCENT COLORS (10% - Highlights) -->
+    <color name="accent_color">#FF5C00</color>           <!-- Orange for CTAs -->
+    <!-- 25% white overlay -->
+</resources>
